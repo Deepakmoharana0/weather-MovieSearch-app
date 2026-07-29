@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Movie Search App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Movie Search</h1>
+
+    <div class="search-box">
+      <input type="text" id="movieInput" placeholder="Enter movie title" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="errorMsg" class="error hidden"></div>
+
+    <div id="movieCard" class="movie-card hidden">
+      <img id="poster" src="" alt="Movie Poster" />
+      <div class="movie-details">
+        <h2 id="movieTitle"></h2>
+        <p id="year"></p>
+        <p id="rating"></p>
+        <p id="plot"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="movie.js"></script>
+</body>
+</html>
