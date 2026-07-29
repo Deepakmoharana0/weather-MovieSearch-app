@@ -42,4 +42,10 @@ weather-MovieSearch-app/
 <img width="1920" height="1020" alt="Screenshot 2026-07-28 220706" src="https://github.com/user-attachments/assets/87678a27-abd1-4dc0-9f41-56076a7c630d" />
 <img width="1920" height="1020" alt="Screenshot 2026-07-28 220728" src="https://github.com/user-attachments/assets/a648400b-d081-417e-befa-c4781a0bba59" />
 
+## 👨‍💻 Author
 
+**Deepak Moharana**
+
+GitHub: https://github.com/Deepakmoharana0
+
+LinkedIn: https://www.linkedin.com/in/deepak-moharana-b9bb023b2/
