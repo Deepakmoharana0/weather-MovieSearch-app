@@ -36,11 +36,17 @@ weather-MovieSearch-app/
 │ └── movie.js
 └── README.md
 
-## Screenshots
+## Screenshots (weather app)
 
 <img width="1920" height="1020" alt="Screenshot 2026-07-28 220645" src="https://github.com/user-attachments/assets/bd368621-8567-47bb-857b-2dcc3b792aec" />
 <img width="1920" height="1020" alt="Screenshot 2026-07-28 220706" src="https://github.com/user-attachments/assets/87678a27-abd1-4dc0-9f41-56076a7c630d" />
 <img width="1920" height="1020" alt="Screenshot 2026-07-28 220728" src="https://github.com/user-attachments/assets/a648400b-d081-417e-befa-c4781a0bba59" />
+
+## Screenshots (movie search app)
+
+<img width="1907" height="896" alt="Screenshot 2026-07-29 111911" src="https://github.com/user-attachments/assets/8765b795-0548-4aa7-bd49-549cda96fa5b" />
+<img width="1920" height="1020" alt="Screenshot 2026-07-29 111459" src="https://github.com/user-attachments/assets/3eee8860-ccba-4402-9526-88aace8b0b47" />
+<img width="1920" height="1020" alt="Screenshot 2026-07-29 111343" src="https://github.com/user-attachments/assets/cfe240f3-b269-4077-bc3b-38fd86031f4e" />
 
 ## 👨‍💻 Author
 
